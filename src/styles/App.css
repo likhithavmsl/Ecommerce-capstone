@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f8fafc;
+}
+
+main {
+  min-height: 80vh;
+  padding: 40px;
+}
+@media (max-width:768px){
+
+.navbar{
+    flex-direction:column;
+}
+
+.nav-links{
+    flex-direction:column;
+    gap:15px;
+}
+
+.products-grid{
+    grid-template-columns:1fr;
+}
+
+.cart-item{
+    flex-direction:column;
+    text-align:center;
+}
+
+.search-box,
+.category-select,
+.sort-select{
+    width:100%;
+    margin:10px 0;
+}
+
+}
